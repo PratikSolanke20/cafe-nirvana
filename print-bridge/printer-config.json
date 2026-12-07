@@ -1,2 +1,11 @@
-﻿{}
-
+﻿{
+  "apiUrl": "PASTE_THE_CLIENTS_WEB_APP_URL_HERE",
+  "bridgeKey": "PASTE_THE_BRIDGE_KEY_HERE",
+  "pollSeconds": 4,
+  "maxRetries": 40,
+  "kitchen": { "ip": "192.168.1.251", "port": 9100, "width": 48 },
+  "counter": { "computer": "localhost", "shareName": "THERMAL", "width": 48 },
+  "logo": "assets/logo-print.png",
+  "licenseUrl": "",
+  "clientId": "NIRVANA-001"
+}

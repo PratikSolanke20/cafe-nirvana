@@ -1,2 +1,17 @@
-﻿{}
-
+﻿{
+  "name": "cafe-nirvana-print-bridge",
+  "version": "1.0.0",
+  "description": "Prints Cafe Nirvana kitchen slips and bills automatically",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js",
+    "test-print": "node bridge.js --test",
+    "sample": "node bridge.js --sample"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

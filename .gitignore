@@ -1,6 +1,9 @@
+# Cafe Nirvana - files Git should skip
 node_modules/
 .env
-.env.local
 *.log
 .DS_Store
 Thumbs.db
+.netlify/
+.vercel/
+print-bridge/printed-jobs.json
